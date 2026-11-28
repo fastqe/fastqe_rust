@@ -2,7 +2,7 @@
   "files": [
     { "url": "data/example.txt", "path": "example.txt" }
   ],
-  "tools": [{tool: "fastqe",
+  "tools": new Aioli [{tool: "fastqe",
    // version: "0.0.6",
   //  program: "fastqe",         // Optional: sub-tool name; not needed for most tools (default: same as tool name)
     urlPrefix: "https://fastqe.github.io/fastqe_rust/",  // Optional: custom path to .wasm assets (default: biowasm CDN)

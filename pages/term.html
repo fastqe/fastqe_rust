@@ -74,3 +74,17 @@ Use a Biowasm compatible Aioli object and create a CLI instance to process FASTQ
 
 <h4>Output of <code>fastqe --help</code>:</h4>
 <pre id="output_help">Loading...</pre>
+
+
+
+
+<h2>Exploring a genome</h2>
+<p>Let's look at the start of the file:</p>
+<pre><code class="language-bash">head -n2 genome.fa</code></pre>
+
+<p>How many sequences are there?</p>
+<pre><code class="language-bash">grep -c ">" genome.fa</code></pre>
+
+<script src="https://sandbox.bio/embed.js" data-cwd="demo" data-height="200" data-config="config.json"></script>
+
+

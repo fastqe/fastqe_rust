@@ -2,13 +2,8 @@
   "files": [
     { "url": "data/example.txt", "path": "example.txt" }
   ],
-  "tools": new Aioli [{tool: "fastqe",
-   // version: "0.0.6",
-  //  program: "fastqe",         // Optional: sub-tool name; not needed for most tools (default: same as tool name)
-    urlPrefix: "https://fastqe.github.io/fastqe_rust/",  // Optional: custom path to .wasm assets (default: biowasm CDN)
-  //  loading: "eager",         // Optional: if set to "lazy", only downloads WebAssembly modules when needed, not at initialization (default: eager)
-   //    reinit: false,           // Optional: if set to true, will reinitialize module after each invocation; not needed for most tools
-}],
+  "tools":  [new Aioli [{tool: "fastqe", 
+    urlPrefix: "https://fastqe.github.io/fastqe_rust/"}]],
   "welcome": "Welcome! example.bam is ready to explore.",
   "welcomeCmd": "fastqe --help",
   "setup": "samtools index example.bam"
